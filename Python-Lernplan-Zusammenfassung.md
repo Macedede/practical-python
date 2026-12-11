@@ -40,27 +40,11 @@ Seriell, nicht parallel. Erst der Kurs, danach je ein Mini-Projekt nach dem ande
 - Jede Session endet mit einem Commit + kurzem Eintrag in `progress.md`
 - Sessionstart: „Wo war ich, was ist der nächste kleine Schritt?"
 - Fällt eine Woche aus: nicht nachholen, einfach weitermachen
-- Interessante Nebenthemen nicht sofort verfolgen, sondern in `topics.md` sammeln — eins nach dem anderen
+- Interessante Nebenthemen nicht sofort verfolgen, sondern in `topics.md` sammeln (max. 10, priorisiert) — eins nach dem anderen
+- Breiter Überblick zum Nachschlagen: `themen-landkarte.md`
 
-## CLAUDE.md (als Datei im Repo-Root angelegt)
-```markdown
-# Lernkontext
-Ich lerne Python und komme aus C/CAPL (Embedded/Automotive-Testing).
-Programmier-Grundlagen sind vorhanden. Wenig Zeit: Sessions 45–90 Min.
-Immer nur ein Projekt gleichzeitig.
-
-# Regeln
-- Erst Hinweise, Schritt für Schritt. Erst wenn ich es selbst versucht habe,
-  die idiomatische Python-Lösung zeigen und das Warum erklären.
-- Unterschiede zu C kurz erklären, Grundlagen der Programmierung überspringen.
-- venv, ruff und pytest gehören zu jedem Projekt.
-- Am Ende jeder Session: Commit vorschlagen und progress.md aktualisieren.
-- Zu Sessionbeginn progress.md lesen und den nächsten kleinen Schritt nennen.
-
-# Kursstruktur (practical-python)
-- Kapitel liegen in Notes/, mein Code kommt nach Work/
-- Solutions/ erst nach meinem eigenen Versuch heranziehen
-```
+## CLAUDE.md
+Siehe [CLAUDE.md](CLAUDE.md) — Tutor-Regeln und Kursstruktur werden nur dort gepflegt.
 
 ## Weitere geprüfte Optionen (nur bei Bedarf)
 - **dabeaz-course/python-mastery** – Folgekurs nach practical-python, anspruchsvoller; passt gut zu einem erfahrenen Entwickler
@@ -70,8 +54,6 @@ Immer nur ein Projekt gleichzeitig.
 - Hinweis: Community-Plugins vor Installation kurz prüfen (Hooks/Skills)
 
 ## Nächster Schritt in Claude Code
-1. practical-python forken und klonen (ggf. schon erledigt, falls dieses Repo der Fork ist)
-2. CLAUDE.md ist angelegt → noch eine leere `progress.md` anlegen
-3. `venv` anlegen, `ruff` + `pytest` installieren
-4. `/output-style learning` aktivieren
-5. Mit Kapitel 1 starten
+1. In VS Code als Interpreter `.venv` wählen (nicht das `python` aus dem PATH, das ist ein anderes)
+2. `/output-style learning` aktivieren
+3. Mit Kapitel 1 starten
